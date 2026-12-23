@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "a1-lan": {
+      "command": "node",
+      "args": [
+        "a1-lan-mcp/server.js"
+      ]
+    }
+  }
+}

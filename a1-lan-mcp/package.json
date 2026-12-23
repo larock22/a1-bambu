@@ -1,0 +1,21 @@
+{
+  "name": "a1-lan-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local stdio MCP for a Bambu Lab A1 using direct LAN MQTT and FTPS",
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "files": ["server.js", "printer.env.example"],
+  "scripts": {
+    "start": "node server.js",
+    "config": "node server.js --config"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "bambu-printer-mcp": "1.1.123"
+  },
+  "allowScripts": {
+    "bambu-printer-mcp": true,
+    "sharp": true
+  }
+}
